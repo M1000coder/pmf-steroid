@@ -29,5 +29,3 @@ node tests/test.js
 - Survey answers are self-reported and biased toward happy, active users. Retention data is only as honest as your cohort definitions.
 - Interview scores are your judgement entered as numbers — garbage in, verdict out.
 
-## Licence
-MIT — free to use, fork and ship. See [LICENSE](LICENSE).
